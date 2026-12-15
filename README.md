@@ -1,4 +1,4 @@
-# Hi, I'm Jeremiah (Ny) McGriff 👋
+# Hi, I'm Jeremiah N. McGriff 👋
 
 Computer Information Systems student at **Valdosta State University** (AI concentration, Computer Science minor) focused on Python development, data analysis, full-stack development, and IT project management.
 
