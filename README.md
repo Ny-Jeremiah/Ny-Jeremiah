@@ -29,3 +29,4 @@ My long-term goal is to lead software products that advance healthcare and resea
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremiah-n-mcgriff/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jnmcgriff@valdosta.edu)
+[![Handshake](https://img.shields.io/badge/Handshake-D3FB52?style=for-the-badge&logoColor=black)](https://valdosta.joinhandshake.com/profiles/jeremiah_mcgriff_vsu)
